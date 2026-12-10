@@ -1,0 +1,8 @@
+{
+  "name": "Remix Roletang Swerte",
+  "description": "Multi-Branch Digital Roleta \u0026 Business Management System for store operations, transparent prize gaming, inventory, and financial control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

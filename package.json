@@ -1,0 +1,51 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "start": "node server.ts",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test src/shared/businessLogic.test.ts src/shared/financeHelpers.test.ts src/shared/pnlHelpers.test.ts src/shared/inventoryHelpers.test.ts src/shared/calendarHelpers.test.ts src/shared/branchIntelligenceHelpers.test.ts src/shared/scratchHelpers.test.ts src/shared/capitalProtection.test.ts src/shared/scratchAutoConfig.test.ts src/shared/friendlyGuides.test.ts src/shared/translations.test.ts server/api.test.ts server/security.test.ts server/securityHardening.test.ts server/financeLedger.test.ts server/pnlEngine.test.ts server/inventoryIntelligence.test.ts server/automationEngine.test.ts server/calendarRoutes.test.ts server/branchIntelligence.test.ts server/notificationsReporting.test.ts server/scratchEngine.test.ts server/capitalProtection.test.ts server/spinLock.test.ts server/e2eValidation.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@gsap/react": "^2.1.2",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "@vitejs/plugin-react": "^6.1.1",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.2.3",
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4",
+    "express": "^4.21.2",
+    "firebase": "^13.4.0",
+    "firebase-admin": "^14.5.1",
+    "gsap": "^3.15.1",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.43.0",
+    "nodemailer": "^10.6.3",
+    "pg": "^8.23.1",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.28.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}
